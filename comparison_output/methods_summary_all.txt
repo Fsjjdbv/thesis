@@ -1,0 +1,15 @@
+FIRST N WITH ERROR <= 1 % (CPE3, unseen paths A-F, all variants; N tested: 10, 20, 30, 40, 50, 55, 60, 65, 70, 75, 100, 150, 200)
+
+method                            | mean: stress RF/V + energy    | worst path: stress RF/V + energy| mean: stress RF/V only        | worst path: stress RF/V only  | E3C vs POD-ROM, worst path    
+ECSW                              | 100                           | 100                           | 100                           | 100                           | 100                           
+EHEIM                             | 75                            | 100                           | 75                            | 100                           | 100                           
+EHEIM + pruning                   | 100                           | 100                           | 40                            | 75                            | 100                           
+FullFOM                           | 75                            | 100                           | 75                            | 75                            | 100                           
+FullFOM + pruning                 | 65                            | 100                           | 60                            | 70                            | 100                           
+Phase-wise                        | 75                            | 75                            | 75                            | 75                            | 100                           
+Phase-wise + pruning              | 65                            | 100                           | 60                            | 70                            | 100                           
+Phase-wise + FullFOM              | 75                            | 150                           | 75                            | 100                           | 150                           
+Phase-wise + FullFOM + pruning    | 50                            | 70                            | 50                            | 70                            | 100                           
+Phase-wise, stratified            | 75                            | 100                           | 65                            | 75                            | 150                           
+Phase-wise + FullFOM + pruning, energy x4.47| 65                            | 75                            | 60                            | 60                            | 100                           
+Phase-wise + FullFOM + pruning, energy x10| 100                           | 100                           | 55                            | 75                            | 100                           

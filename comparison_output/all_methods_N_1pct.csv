@@ -1,0 +1,10 @@
+method,N_1pct_first,N_1pct_robust
+ECSW,88.1,88.1
+EHEIM,57.6,57.6
+FullFOM,54.3,54.3
+Phase-wise EHEIM,64.5,64.5
+Phase-wise FullFOM,68.5,68.5
+EHEIM + pruning,38.0,51.0
+FullFOM + pruning,56.5,56.5
+Phase-wise EHEIM + pruning,59.4,59.4
+Phase-wise FullFOM + pruning,47.7,47.7
